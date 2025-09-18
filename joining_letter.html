@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Certificate of Fitness</title>
+    <link rel="stylesheet" href="./joining_letter.css">
+  </head>
+  <body>
+    <form id="form-container">
+      <!-- Header -->
+      <p style="text-align: end">
+        <input type="text" name="" id="header1" style="width: 300px" />
+      </p>
+      <p style="text-align: end">
+        <input type="text" name="" id="header2" style="width: 300px" />
+      </p>
+      <p style="text-align: end">
+        <input type="text" name="" id="header3" style="width: 300px" />
+      </p>
+
+      <h2>नियुक्ति पत्र</h2>
+
+      <p style="margin-bottom: 40px;">
+        आपका प्रार्थना पत्र दिनांक <input style="width: 100px" id="date1" type="date" />
+
+        तथा साक्षात्कार दिनांक<input style="width: 100px" id="interview_date" type="date" />
+
+        के सन्दर्भ में आपको सूचित किया जाता है कि दिनांक<input
+          style="width: 100px"
+          id="date_of_join"
+          type="date"
+        />
+        से दिनांक<input style="width: 100px" id="date_of_end" type="date" /> तक आपको निम्नलिखित
+        सेवा शर्तो पर अकुशल श्रमिक के रूप में नियुक्त किया जाता है।
+      </p>
+
+      <p>1. यह नौकरी अस्थायी होगी।</p>
+
+      <p>
+        2.नोकरी की अवधि में कोई भी पक्ष बिना किसी पूर्व सूचना के अथवा कारण नौकरी
+        समाप्त कर सकता है।
+      </p>
+      <p>
+        3. उपरोक्त अवधि पूरी होने पर नौकरी स्वतः समाप्त हो जाएगी यदि उपरोक्त
+        अवधि पूरी होने के बाद किसी कारण से आपको नौकरी पर रखा जाता है तो रोवा
+        शर्त यही होगी जब तक की अन्य शर्तो की लिखित में पुष्टी न कर दी जाए।
+      </p>
+
+      <p>
+        4. आपका वेतन हरियाणा प्रदेश सरकार द्वारा निर्धारित न्यूनतम वेतन होगा।
+      </p>
+      <p>5 आप निर्धारित सेवा नियमो व विनियमो व समय का पालन करेंगे।</p>
+      <p>
+        6. आपको आवश्यकता अनुसार अकुशल श्रेणी का कोई भी कार्य आवांटित किया जा
+        सकता है एवं आपकी साईट भी आवश्यकता अनुसार बदली जा साकती है।
+      </p>
+
+      <p>
+        7. आपका दिया हुआ पता माना जाएगा और उस पते पर भेजे पत्र आप पर पहुँचे माने
+        जाएंगे।
+      </p>
+
+      <p>
+        यदि आपको उपरोक्त सेवा शर्त स्वीकार है है तो आप नियुक्त पत्र की एक
+        प्रतिलिपिदर हस्ताक्षर करके लौटा दे। ठेकेदार श्रमिक श्रमिका
+      </p>
+
+      <!-- Footer -->
+
+      <div class="grid-container">
+        <div class="grid-item">
+          <input id="file1" type="file" />
+          <p >श्रमिक/श्रमिका</p>
+        </div>
+        <div class="grid-item">
+          <input id="file2" type="file" />
+          <p >ठेकेदार</p>
+        </div>
+        
+        
+      </div>
+      <div class="btn" >
+        <button type="button" id="prevBtn">Previous</button>
+          <button type="submit">Save Data</button>
+      </div>
+        <div id="errorMsg"></div>
+    </form>
+    <script src="./joining_letter.js"></script>
+  </body>
+</html>

@@ -1,0 +1,252 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f1f3f6;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.container .mainbox {
+  width: 80%;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 5px 12px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+}
+
+/* Form */
+.container .mainbox form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Inner Section */
+.container .mainbox .inner_container {
+  width: 100%;
+}
+
+/* Input Fields */
+.container .mainbox .inner_container .field_area {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.container .mainbox .inner_container .field_area label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+.container .mainbox .inner_container .field_area input,
+.container .mainbox .inner_container .field_area select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  background-color: #fafafa;
+}
+
+.container .mainbox .inner_container .field_area input:focus,
+.container .mainbox .inner_container .field_area select:focus {
+  border: 1px solid #007bff;
+  background: #fff;
+  outline: none;
+}
+
+/* Tables */
+.container .mainbox .inner_container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.container .mainbox .inner_container table th,
+.container .mainbox .inner_container table td {
+  border: 1px solid #000;
+  padding: 8px;
+  text-align: center;
+}
+
+.container .mainbox .inner_container .text {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Buttons */
+.container .mainbox .inner_container .btn {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.container .mainbox .inner_container .btn button {
+  width: 18%;
+  padding: 10px 8px;
+  background-color: #4590e1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.container .mainbox .inner_container .btn button:hover {
+  background-color: #1e73d9;
+}
+
+/* Table Inputs */
+.container .mainbox .inner_container table td input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.container .mainbox .inner_container table td input:focus {
+  border: 1px solid #007bff;
+  background: #fff;
+  outline: none;
+}
+ #errorMsg {
+      color: red;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+ /* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f1f3f6;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.mainbox {
+  width: 80%;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 5px 12px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inner_container {
+  width: 100%;
+}
+
+.field_area {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field_area label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+.field_area input,
+.field_area select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  background-color: #fafafa;
+}
+
+.field_area input:focus,
+.field_area select:focus {
+  border: 1px solid #007bff;
+  background: #fff;
+  outline: none;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table th,
+table td {
+  border: 1px solid #000;
+  padding: 8px;
+  text-align: center;
+}
+
+.text {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.btn button {
+  width: 18%;
+  padding: 10px 8px;
+  background-color: #4590e1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn button:hover {
+  background-color: #1e73d9;
+}
+
+table td input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}table td input:focus{
+    border: 1px solid #007bff;
+    background: #fff;
+    outline: none;
+} */

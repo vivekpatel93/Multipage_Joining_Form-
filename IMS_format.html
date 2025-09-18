@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pre Employment Medical Check-Up</title>
+  <link rel="stylesheet" href="IMS_format.css">
+</head>
+<body>
+  <form class="form-container" id="imsForm">
+    <!-- Header -->
+    <div class="header">
+      <div class="header-logo">LOGO</div>
+      <div class="header-center">
+        <strong>IMS-Format</strong><br />
+        Pre Employment Medical Check-Up<br />
+        Company/Contractors Employees
+      </div>
+      <div class="header-right">
+        <div>Doc No. <input type="text" name="doc_no" /></div>
+        <div>Issue No. <input type="text" name="issue_no" /></div>
+        <div>Issue Date: <input type="date" name="issue_date" /></div>
+      </div>
+    </div>
+
+    <h2>MERINO INDUSTRIES LIMITED ROHAD, HARYANA - 124507</h2>
+    <p style="text-align: center">
+      <strong>
+        Pre Employment Medical Check-Up Company/Contractors Employees
+      </strong>
+    </p>
+
+    <!-- Input Fields -->
+    <div class="field"><label>Emp. Name</label><input type="text" name="emp_name" required></div>
+    <div class="field"><label>Emp. Code</label><input type="text" name="emp_code" required></div>
+    <div class="field"><label>Date of Joining</label><input type="date" name="doj" required></div>
+    <div class="field"><label>Department</label><input type="text" name="department"></div>
+    <div class="field"><label>Date of Birth</label><input type="date" name="dob" required></div>
+    <div class="field">
+      <label>Sex</label>
+      <div style="flex: 1; display: flex; gap: 20px; flex-wrap: wrap;">
+        <label><input type="radio" name="sex" value="Male" required> Male</label>
+        <label><input type="radio" name="sex" value="Female"> Female</label>
+        <label><input type="radio" name="sex" value="Other"> Other</label>
+      </div>
+    </div>
+    <div class="field"><label>Weight</label><input type="text" name="weight"></div>
+    <div class="field"><label>Vision Far (R / L)</label>
+      <input type="text" placeholder="R" name="vision_far_r">
+      <input type="text" placeholder="L" name="vision_far_l">
+    </div>
+    <div class="field"><label>Vision Near</label><input type="text" name="vision_near"></div>
+    <div class="field"><label>Vision Colour</label><input type="text" name="vision_colour"></div>
+    <div class="field"><label>Pulse</label><input type="text" name="pulse"></div>
+    <div class="field"><label>B.P</label><input type="text" name="bp"></div>
+    <div class="field"><label>Temperature</label><input type="text" name="temperature"></div>
+    <div class="field"><label>Oxi Pulse</label><input type="text" name="oxi_pulse"></div>
+    <div class="field"><label>General Physical Examination</label><input type="text" name="general_exam" required></div>
+    <div class="field"><label>Certified Fit/Unfit for Limited Duty</label><input type="text" name="fitness_status"></div>
+    <div class="field"><label>Date</label><input type="date" name="cert_date" required></div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <p>(Certified Compounder)</p>
+      <div class="signature">
+        <div></div>
+        <div></div>
+      </div>
+      <div class="signature">
+        <div>Prepared By</div>
+        <div>Approved By</div>
+      </div>
+    </div>
+
+    <div id="errorMsg"></div>
+
+    <!-- Submit Button -->
+    <div class="submit-box">
+      <button type="button" id="prevBtn">Previous</button>
+      <button type="submit">Next</button>
+    </div>
+  </form>
+
+  <script src="IMS_format.js"></script>
+</body>
+</html>

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FORM–2 (Revised) – Nomination & Declaration</title>
+  <link rel="stylesheet" href="./nomination_and_declaration.css">
+
+</head>
+
+<body>
+  <div class="container">
+    <form id="form">
+      <h2 class="title">Form – 2 (Revised)</h2>
+      <h3 class="title" style="font-size:18px; text-decoration:underline;">Nomination and Declaration Form</h3>
+      <div class="subtitle">For Exempted / Unexempted Establishments</div>
+      <div class="small-note">
+        (Declaration and Nomination Form under the Employees’ Provident Funds & Employees’ Pension Scheme)<br />
+        (Paragraph 33 & 61 (1) of the EPF Scheme, 1952 & Paragraph 18 of the EPS, 1995)
+      </div>
+
+      <!-- Items 1–8 -->
+      <div class="table-wrap">
+        <table class="kv">
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Name (In Block Letters)</td>
+              <td class="colon">:</td>
+              <td><input type="text" id="fullName" name="fullName" required /></td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Father’s / Husband’s Name</td>
+              <td class="colon">:</td>
+              <td><input type="text" id="parentOrSpouse" name="parentOrSpouse" required /></td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Date of Birth</td>
+              <td class="colon">:</td>
+              <td><input type="date" id="dob" name="dob" required /></td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Sex</td>
+              <td class="colon">:</td>
+              <td>
+                <div class="row">
+                  <div class="col">
+                    <select name="sex">
+                      <option value="">Select</option>
+                      <option value="Male">Male</option>
+                      <option value="Female">Female</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </div>
+                  <div class="col">
+                    <label class="muted">Marital Status</label>
+                    <select id="maritalStatus" name="maritalStatus">
+                      <option value="">Select</option>
+                      <option value="Single">Single</option>
+                      <option value="Married">Married</option>
+                      <option value="Widowed">Widowed</option>
+                      <option value="Divorced">Divorced</option>
+                    </select>
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td>Account Number</td>
+              <td class="colon">:</td>
+              <td>
+                <div class="acct-boxes">
+                  <!-- 12 cells – adjust if needed -->
+                  <input type="text" id="accountNumber" maxlength="16">
+                </div>
+                <div class="muted" style="margin-top:6px;">(Enter account number)</div>
+              </td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td>Address</td>
+              <td class="colon">:</td>
+              <td>
+                <div class="muted">Permanent</div>
+                <textarea id="permanentAddress" name="permanentAddress"
+                  placeholder="House/Street, Area, City, State, PIN"></textarea>
+                <div class="spacer-xs"></div>
+                <div class="muted">Temporary</div>
+                <textarea id="temporaryAddress" name="temporaryAddress"
+                  placeholder="House/Street, Area, City, State, PIN"></textarea>
+              </td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td>Date of Joining</td>
+              <td class="colon">:</td>
+              <td>
+                <div class="row">
+                  <div class="col">
+                    <label class="muted">EPF</label>
+                    <input type="date" id="epf" name="epf" />
+                  </div>
+                  <div class="col">
+                    <label class="muted">EPS</label>
+                    <input type="date" id="eps" name="eps" />
+                  </div>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PART A (EPF) -->
+      <div class="line"></div>
+      <h3 class="title" style="text-decoration:underline; font-size:16px;">PART – A (EPF)</h3>
+      <p class="para">
+        I hereby nominate the person(s) / cancel the nomination made by me previously and person(s) mentioned below to
+        receive the amount standing to my credit in the Employees’ Provident Fund, in the event of my death.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="min-width:220px;">Name & Address of the Nominee / Nominees</th>
+              <th>Nominee’s relationship with the member</th>
+              <th style="min-width:130px;">Date of Birth</th>
+              <th>Total amount of share of accumulation in provident fund to be paid to each nominee</th>
+              <th>If the nominee is minor, name & address and relationship of the guardian who may receive the amount
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- 3 rows to allow multiple nominees -->
+            <tr>
+              <td><textarea id="epfNominee1NameAddr"></textarea></td>
+              <td><input type="text" id="epfNominee1Relation"></td>
+              <td><input type="date" id="epfNominee1Dob"></td>
+              <td><input type="text" id="epfNominee1Share" placeholder="% or amount"></td>
+              <td><textarea id="epfNominee1Guardian"></textarea></td>
+            </tr>
+            <tr>
+              <td><textarea id="epfNominee2NameAddr"></textarea></td>
+              <td><input type="text" id="epfNominee2Relation"></td>
+              <td><input type="date" id="epfNominee2Dob"></td>
+              <td><input type="text" id="epfNominee2Share" placeholder="% or amount"></td>
+              <td><textarea id="epfNominee2Guardian"></textarea></td>
+            </tr>
+
+
+            <tr>
+              <td><textarea id="epfNominee3NameAddr"></textarea></td>
+              <td><input type="text" id="epfNominee3Relation"></td>
+              <td><input type="date" id="epfNominee3Dob"></td>
+              <td><input type="text" id="epfNominee3Share" placeholder="% or amount"></td>
+              <td><textarea id="epfNominee3Guardian"></textarea></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ol class="para" style="padding-left:18px;">
+        <li>Certified that I have no family as defined in para 2 (g) of the Employees’ Provident Fund Scheme 1952 and
+          should I acquire a family hereafter the above nomination should be deemed as cancelled.</li>
+        <li>Certified that my father / mother is / are dependent upon me.</li>
+        <li>Unmarried members in the absence of dependent parents may nominate any other person to receive the shares.
+        </li>
+      </ol>
+
+      <div class="row" style="align-items:flex-end; margin-top:6px;">
+        <div class="col">
+          <div class="muted">Note: A fresh nomination shall be made by the member on his/her marriage and any nomination
+            made before such marriage shall be deemed to be invalid.</div>
+        </div>
+        <div class="col right">
+          <span class="muted">Signature or thumb impression of the Subscriber</span>
+          <div class="signature-line"></div>
+        </div>
+      </div>
+
+      <!-- PART B (EPS) -->
+      <div class="line"></div>
+      <h3 class="title" style="text-decoration:underline; font-size:16px;">PART – B (EPS)</h3>
+      <p class="para">
+        I hereby furnish below particulars of the members of my family who would be eligible to receive widow/children
+        pension
+        in the event of my death.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:70px;">S.No</th>
+              <th>Name of the Family Members</th>
+              <th>Address</th>
+              <th style="min-width:130px;">Date of Birth</th>
+              <th>Relationship</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- 5 rows -->
+            <tr>
+              <td>1</td>
+              <td><input type="text" id="epsFam1Name"></td>
+              <td><input type="text" id="epsFam1Addr"></td>
+              <td><input type="date" id="epsFam1Dob"></td>
+              <td><input type="text" id="epsFam1Rel"></td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td><input type="text" id="epsFam2Name"></td>
+              <td><input type="text" id="epsFam2Addr"></td>
+              <td><input type="date" id="epsFam2Dob"></td>
+              <td><input type="text" id="epsFam2Rel"></td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td><input type="text" id="epsFam3Name"></td>
+              <td><input type="text" id="epsFam3Addr"></td>
+              <td><input type="date" id="epsFam3Dob"></td>
+              <td><input type="text" id="epsFam3Rel"></td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td><input type="text" id="epsFam4Name"></td>
+              <td><input type="text" id="epsFam4Addr"></td>
+              <td><input type="date" id="epsFam4Dob"></td>
+              <td><input type="text" id="epsFam4Rel"></td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td><input type="text" id="epsFam5Name"></td>
+              <td><input type="text" id="epsFam5Addr"></td>
+              <td><input type="date" id="epsFam5Dob"></td>
+              <td><input type="text" id="epsFam5Rel"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="para">
+        Certified that I have no family as defined in para 2 (vii) of the Employees’ Pension Scheme 1995 and should I
+        acquire a family hereafter the above nomination should be deemed as cancelled.
+      </p>
+
+      <p class="para">
+        I hereby nominate the following person for receiving the monthly widow pension (admissible under para
+        16(2)(g)(i) & (ii))
+        in the event of my death without leaving any eligible family member for receiving pension.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Name & Address of the Nominee</th>
+              <th style="min-width:130px;">Date of Birth</th>
+              <th>Relationship with the member</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><textarea name="eps_nominee_name_addr"></textarea></td>
+              <td><input type="date" name="eps_nominee_dob"></td>
+              <td><input type="text" name="eps_nominee_rel"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="row" style="margin-top:10px;">
+        <div class="col">
+          Date: <input type="date" name="subscriber_date" />
+        </div>
+        <div class="col right">
+          <span class="muted">Signature / Thumb impression of the Subscriber</span>
+          <div class="signature-line"></div>
+        </div>
+      </div>
+
+      <!-- Certificate by Employer -->
+      <div class="line"></div>
+      <h3 class="title" style="text-decoration:underline; font-size:15px;">Certificate by Employer</h3>
+      <p class="para">
+        Certified that the above declaration and nomination has been signed/thumb impressed before Shri/Smt/Kum
+        <input type="text" name="emp_cert_person" style="width:260px;">
+        employed in my establishment after he/she has read the entry/entries have been read over to him/her by me and
+        got confirmed by him/her.
+      </p>
+
+      <div class="row" style="margin-top:10px;">
+        <div class="col">
+          Place: <input type="text" name="emp_cert_place" />
+          <div class="spacer-xs"></div>
+          Date: <input type="date" name="emp_cert_date" />
+        </div>
+        <div class="col right">
+          <div class="muted">Name & Address of the Establishment</div>
+          <textarea id="establishmentDetails" name="establishmentDetails"
+            placeholder="Enter name & address of the establishment"></textarea>
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="actions">
+        <button type="click" id="prevbtn">Previous</button>
+        <button type="submit">Next</button>
+      </div>
+      <div id="errorMsg"></div>
+    </form>
+  </div>
+  <script src="./nomination_and_declaration.js"></script>
+</body>
+
+</html>

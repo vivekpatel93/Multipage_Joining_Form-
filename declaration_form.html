@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESI Declaration Form</title>
+  <link rel="stylesheet" href="./declaration_form.css">
+</head>
+<body>
+  <h2>DECLARATION FORM (FORM - 1)</h2>
+  <form id="declarationForm">
+    <!-- Section A -->
+    <div class="section">
+      <h3>(A) Insured Person's Particulars</h3>
+      <div class="row">
+        <label for="insuranceNo">Insurance No:</label>
+        <!-- <input type="text" id="insuranceNo" required> -->
+         <input type="text" id="insuranceNo" name="insuranceNo" required>
+         
+      </div>
+      <div class="row">
+        <label for="insuredName">Name (in block capital):</label>
+        <input type="text" id="insuredName" name="insuredName" required>
+      </div>
+      <div class="row">
+        <label for="fatherHusband">Father's / Husband's Name:</label>
+        <input type="text" id="fatherHusband" required>
+      </div>
+      <div class="row">
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" required>
+      </div>
+      <div class="row">
+        <label for="maritalStatus">Martial Status:</label>
+        <select id="maritalStatus" required>
+          <option value="">--Select--</option>
+          <option>Married</option>
+          <option>Single</option>
+          <option>Divorce</option>
+          <option>Widow</option>
+        </select>
+      </div>
+      <div class="row">
+        <label for="sex">Sex:</label>
+        <select id="sex" required>
+          <option value="">--Select--</option>
+          <option>Male</option>
+          <option>Female</option>
+        </select>
+      </div>
+      <div class="row">
+        <label for="presentAddress">Present Address:</label>
+        <textarea id="presentAddress" required></textarea>
+      </div>
+      <div class="row">
+        <label for="presentPin">PIN:</label>
+        <input type="text" id="presentPin" maxlength="6" required>
+      </div>
+      <div class="row">
+        <label for="presentEmail">Email:</label>
+        <input type="email" id="presentEmail" required>
+      </div>
+      <div class="row">
+        <label for="permanentAddress">Permanent Address:</label>
+        <textarea id="permanentAddress" required></textarea>
+      </div>
+    </div>
+
+    <!-- Section B -->
+    <div class="section">
+      <h3>(B) Employer's Particulars</h3>
+      <div class="row">
+        <label for="appointmentDate">Date of Appointment:</label>
+        <input type="date" id="appointmentDate" required>
+      </div>
+      <div class="row">
+        <label for="employerAddress">Name & Address of Employer:</label>
+        <textarea id="employerAddress" required></textarea>
+      </div>
+      <div class="row">
+        <label for="previousInsurance">Previous Insurance No (if any):</label>
+        <input type="text" id="previousInsurance">
+      </div>
+      <div class="row">
+        <label for="employerCode">Employer's Code No:</label>
+        <input type="text" id="employerCode" required>
+      </div>
+    </div>
+
+    <!-- Section C -->
+    <div class="section">
+      <h3>(C) Nominee Details</h3>
+      <table>
+        <tr>
+          <th>Name of Nominee</th>
+          <th>Relationship</th>
+          <th>Address</th>
+        </tr>
+        <tr>
+          <td><input type="text" id="nomineeName" required></td>
+          <td><input type="text" id="nomineeRelation" required></td>
+          <td><input type="text" id="nomineeAddress" required></td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- Section D -->
+    <div class="section">
+      <h3>(D) Family Particulars of Insured Person</h3>
+      <table>
+        <tr>
+          <th>Sl. No</th>
+          <th>Name</th>
+          <th>Date of Birth</th>
+          <th>Relationship</th>
+          <th>Residing (Yes/No)</th>
+          <th>Town</th>
+          <th>State</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td><input type="text" id="familyName1"></td>
+          <td><input type="date" id="familyDob1"></td>
+          <td><input type="text" id="familyRelation1"></td>
+          <td>
+            <select id="familyReside1"><option>Yes</option><option>No</option></select>
+          </td>
+          <td><input type="text" id="familyTown1"></td>
+          <td><input type="text" id="familyState1"></td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- Section E -->
+    <div class="section">
+      <h3>ESI CORPORATION – Temporary Identity Card</h3>
+      <div class="identity-card">
+        <table>
+          <tr><td>Name</td><td><input type="text" id="idName"></td></tr>
+          <tr><td>Insurance No</td><td><input type="text" id="idInsNo"></td></tr>
+          <tr><td>Father's/Husband's Name</td><td><input type="text" id="idFather"></td></tr>
+          <tr><td>Branch Office</td><td><input type="text" id="idBranch"></td></tr>
+          <tr><td>Date of Entry</td><td><input type="date" id="idEntryDate"></td></tr>
+          <tr><td>Date of Birth</td><td><input type="date" id="idDob"></td></tr>
+          <tr><td>Dispensary</td><td><input type="text" id="idDispensary"></td></tr>
+          <tr><td>Employer Details</td><td><textarea id="idEmployer"></textarea></td></tr>
+        </table>
+        <div style="
+  border:1px solid #000; 
+  display:flex; 
+  flex-direction:column; 
+  justify-content:space-evenly; 
+  align-items:center; 
+  height:200px;
+">
+  <p style="margin:5px 0;">Photograph</p>
+  <input type="file" style="text-align:center;">
+</div>
+
+      </div>
+      <p><b>Valid for 3 months from the date of appointment</b></p>
+    </div>
+
+    <div id="errorMsg"></div>
+
+    <div class="submit-btn">
+      <button type="button" id="prevBtn">Previous</button>
+      <button type="submit">Next</button>
+    </div>
+  </form>
+
+  <script src="./declaration_from.js"></script>
+</body>
+</html>

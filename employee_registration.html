@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./registration.css">
+</head>
+
+<body>
+    <section class="container">
+        <section class="mainbox">
+            <div class="text">
+                <h2>Employee Registration Form</h2>
+            </div>
+            <form id="emp_register">
+                <div class="field_box">
+                    <label for="employeeName">Name of Employee : </label>
+                    <input id="employeeName" type="text" placeholder="Complete Name" required>
+                </div>
+                <div class="field_box">
+                    <label for="fatherName">Father's/Spouse Name :</label>
+                    <input id="fatherName" type="text" required>
+                </div>
+                <div class="field_box">
+                    <label for="motherName">Mother Name :</label>
+                    <input id="motherName" type="text" required>
+                </div>
+                <div class="field_box">
+                    <label for="gender">Gender : </label>
+                    <select name="gender" id="gender">
+                        <option value="">Select Option</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Others">Others</option>
+                    </select>
+                </div>
+                <div class="field_box">
+                    <label for="maritalStatus">Marital Status : </label>
+                    <select name="maritalStatus" id="maritalStatus">
+                        <option value="">Select Option</option>
+                        <option value="Single">Single</option>
+                        <option value="Married">Married</option>
+                        
+                    </select>
+                </div>
+                <div class="field_box">
+                    <label for="dob">Date of Birth : </label><input id="dob" type="date">
+                </div>
+                <div class="field_box">
+                    <label for="religion">Religion(Gen/OBC/SC/ST/Minority) : </label>
+                    <select name="religion" id="religion">
+                        <option value="">Select Religion</option>
+                        <option value="General">General</option>
+                        <option value="OBC">OBC</option>
+                        <option value="SC">SC</option>
+                        <option value="ST">ST</option>
+                        <option value="Minority">Minority</option>
+                    </select>
+                </div>
+                <div class="field_box">
+                    <label for="qualification">Qualifications : </label><input id="qualification" type="text">
+                </div>
+                <div class="field_box">
+
+                    <label for="bloodGroup">Blood Group : </label>
+                    <select name="bloodGroup" id="bloodGroup">
+                        <option value="">Select Blood Group</option>
+                        <option value="O-">O-</option>
+                        <option value="O+">O+</option>
+                        <option value="A-">A-</option>
+                        <option value="A+">A+</option>
+                        <option value="B-">B-</option>
+                        <option value="B+">B+</option>
+                        <option value="AB-">AB-</option>
+                        <option value="AB+">AB+</option>
+                    </select>
+                </div>
+                <div class="field_box">
+                    <label for="personalEmail">Personal Email Id(active) : </label><input id="personalEmail" type="email" placeholder="abc@gmail.com"  required>
+                </div>
+                <div class="field_box">
+                    <label for="emergencyContactPerson">Emergency Contact Person Name : </label><input id="emergencyContactPerson" type="text">
+                </div>
+                <div class="field_box">
+                    <label for="emergencyContact">Emergency Contact Person Number</label><input id="emergencyContact" type="tel" required>
+                </div>
+                <div class="field_box">
+                    <label for="permanentAddress">Permanent Address : </label><textarea name="" id="permanentAddress"></textarea>
+                </div>
+                <div class="field_box">
+                    <label for="temporaryAddress">Temporary Address : </label><textarea name="" id="temporaryAddress"></textarea>
+                </div>
+                <div class="field_box">
+                    <label for="contactNumber">Contact Number : </label><input id="contactNumber" type="tel">
+                </div>
+                <div class="field_box">
+                    <label for="department">Department : </label><input id="department" type="text">
+                </div>
+                <div class="field_box">
+                    <label for="designation">Designation</label><input id="designation" type="text">
+                </div>
+                <div class="field_box">
+                    <label for="workLocation">Work Location : </label><input id="workLocation" type="text">
+                </div>
+                <div class="field_box">
+                    <label for="totalExperience">Total Experience : </label><input id="totalExperience" type="number" max="30" min="0">
+                </div>
+                <div class="field_box">
+                    <label for="prevCompanyLoc">Name of previous company with location : </label><input id="prevCompanyLoc" type="text">
+                </div>
+                <div class="field_box">
+                    <label for="exitUANNumber">Exiting UAN number : </label><input id="exitUANNumber" type="text">
+                </div>
+                <div class="field_box">
+                    <label for="exitESICNumber">Exiting ESIC number : </label><input id="exitESICNumber" type="text">
+                </div>
+                <div class="field_box">
+                    <label for="bankName">Bank Name</label><input id="bankName" type="text" required>
+                </div>
+                <div class="field_box">
+                    <label for="bankAccountNumber">Bank A/C No : </label><input id="bankAccountNumber" type="text"required>
+                </div>
+                <div class="field_box">
+                    <label for="ifscCode">IFSC Code :</label><input id="ifscCode" type="text"required>
+                </div>
+                <div class="field_box">
+                    <label for="adharNumber">Adhar Card Number :</label><input id="adharNumber" type="text" maxlength="12">
+                </div>
+                <div class="field_box">
+                    <label for="panNumber">PAN Card Number : </label><input id="panNumber" type="text" maxlength="10" required>
+                </div>
+                <div class="btn">
+                    <button type="click" id="prevBtn">Previous</button>
+                    <button type="submit">Next</button>
+                </div>
+                <section class="field_box">
+                    <div id="errorMsg"></div>
+                </section>
+                
+            </form>
+        </section>
+    </section>
+    <script src="./employee_register.js"></script>
+</body>
+
+</html>

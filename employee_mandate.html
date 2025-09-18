@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Mandate Form</title>
+  <link rel="stylesheet" href="./employee_mandate.css">
+</head>
+<body>
+  <div class="form-container">
+    <form id="emp_mandate_form">
+      <h2>Employee Mandate Form for e-payment through RTGS/NEFT</h2>
+      <p class="note">I hereby give my mandate to credit in my bank account through RTGS/NEFT/DCFT. The details of bank account are given below:</p>
+      
+      <table>
+        <tr>
+          <td>Beneficiary Name</td>
+          <td><input type="text" id="beneficiaryName" required></td>
+        </tr>
+        <tr>
+          <td>Beneficiary Bank Name</td>
+          <td><input type="text" id="beneficiaryBankName" required></td>
+        </tr>
+        <tr>
+          <td>Bank Branch Location</td>
+          <td><input type="text" id="branchLocation"></td>
+        </tr>
+        <tr>
+          <td>Type of A/c</td>
+          <td>
+            <select name="accountType" id="accountType" required>
+              <option value="">----- Select -----</option>
+              <option value="savings">Savings</option>
+              <option value="current">Current</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Account Number</td>
+          <td><input type="text" id="accountNumber" required></td>
+        </tr>
+        <tr>
+          <td>IFSC Code</td>
+          <td><input type="text" id="ifscCode" required></td>
+        </tr>
+        <tr>
+          <td>Mobile No</td>
+          <td><input type="tel" id="mobileNumber" name="mobileNumber" maxlength="10" required></td>
+        </tr>
+        <tr>
+          <td>E-mail Id</td>
+          <td><input type="email" id="email"></td>
+        </tr>
+      </table>
+
+      <p class="declaration">
+        I hereby declare that the particulars given above are correct and complete. If the transaction is delayed or not effected at all for any reason of incomplete or incorrect information, I would not hold the company responsible.  
+        <br><br>
+        (Also enclosed is the cancelled cheque in original to enable you to verify the details.)
+      </p>
+
+      <div class="signature-section">
+        <p><b>Signature of Employee: <input id="employeeSign" type="file"></b></p>
+      </div>
+
+      <!-- Bank Certification -->
+      <div class="bank-cert">
+        <h3>Bank Certification</h3>
+        <p style="font-size:14px;">
+          We certify the details given as above in respect of Mr./Mrs./Ms. 
+          <input type="text" id="bankCertificateName" name="bankCertificateName" style="width:200px;"> 
+          under Account Number 
+          <input type="text" id="bankAccountNumber" name="bankAccountNumber" style="width:200px;"> are correct.
+        </p>
+        <div class="flex">
+          <div>
+            Date: <input type="date" id="bankCertificateDate" name="bankCertificateDate">
+          </div>
+          <div>
+            Signature of the Bank official with stamp<br>
+            Name: <input type="text" id="bankOfficialName" name="bankOfficialName"><br>
+            Designation: <input type="text" id="bankOfficialDesignation" name="bankOfficialDesignation">
+          </div>
+        </div>
+      </div>
+
+      <!-- Office Use -->
+      <div class="office-use">
+        <h3>For Office Use Only (To be filled by T/office of MPPL)</h3>
+        <table>
+          <tr>
+            <td>4 Digit Employee Code (as per pis)</td>
+            <td><input type="text" id="empCode4" name="empCode4" maxlength="4"></td>
+          </tr>
+          <tr>
+            <td>6 Digit Employee Code (as per in-06)</td>
+            <td><input type="text" id="empCode6" name="empCode6" maxlength="6"></td>
+          </tr>
+          <tr>
+            <td>Division Code</td>
+            <td><input type="text" id="divisionCode" name="divisionCode"></td>
+          </tr>
+        </table>
+        <div class="flex">
+          <div>Date: <input type="date" id="officeDate" name="officeDate"></div>
+          <div>Signature: <input  id="sign" type="file"></div>
+        </div>
+      </div>
+
+      <!-- Buttons -->
+      <div class="form-actions">
+        <button type="click" id="prevBtn">Previous</button>
+        <button type="submit">Next</button>
+      </div>
+      <section class="field_box">
+                    <div id="errorMsg"></div>
+      </section>
+    </form>
+  </div>
+  <script src="./employee_mandate.js"></script>
+</body>
+</html>

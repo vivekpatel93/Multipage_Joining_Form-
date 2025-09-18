@@ -1,0 +1,106 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f9f9f9;
+      padding: 20px;
+    }
+
+    .form-container {
+      background: #fff;
+      border: 1px solid #000;
+      padding: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 18px;
+      text-decoration: underline;
+      margin-bottom: 15px;
+    }
+
+    p {
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 15px;
+    }
+
+    table td,
+    table th {
+      border: 1px solid #000;
+      padding: 8px;
+      font-size: 14px;
+    }
+    table td input{
+      width: 100%;
+      font-size: 14px;
+      padding: 5px;
+    }
+    table td select{
+      width: 100%;
+      padding: 5px;
+    }
+    .signature {
+      margin-top: 30px;
+      font-size: 14px;
+    }
+
+    .signature p {
+      margin: 5px 0;
+    }
+
+    .bank-certification {
+      margin-top: 30px;
+    }
+
+    .bank-certification h3 {
+      text-align: center;
+      text-decoration: underline;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .office-use {
+      margin-top: 30px;
+    }
+
+    .office-use h3 {
+      text-align: center;
+      font-size: 14px;
+      margin-bottom: 10px;
+      text-decoration: underline;
+    }
+    .form-actions{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .form-actions button{
+      width: 10%;
+      background-color: rgb(80, 80, 255);
+      padding: 8px 10px;
+      border: none;
+      border-radius: 5px;
+      color: white;
+    }
+    .field_box{
+      display: flex;
+      justify-content:flex-start;
+      align-items: center;
+    }
+    #errorMsg{
+      color: red;
+      margin-top: 10px;
+      font-size: 14px;
+    }

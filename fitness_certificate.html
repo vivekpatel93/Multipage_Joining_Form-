@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Certificate of Fitness</title>
+    <link rel="stylesheet" href="./fitness_certificate.css">
+
+  </head>
+  <body>
+    <form id="form-container">
+      <!-- Header -->
+      <div class="header">
+        <div class="header-left">
+          <!-- logo -->
+        </div>
+        <div class="header-mid">Certificate of Fitness</div>
+        <div class="header-right">
+            <label for="issue_number">Issue Number:</label>
+            <input id="issue_number" type="text">
+            <label for="issue_date">Issue Date:</label>
+            <input id="issue_date" type="date">
+        </div>
+      </div>
+
+      <h2>Certificate of Fitness</h2>
+
+      <p>Serial No: <input type="text" id="serial_no" style="width: 150px" /></p>
+      <p>
+        Date:
+        <input id="date" type="date" style="width: 150px" placeholder="DD/MM/YYYY" />
+        <!-- <input type="date" name="" id=""> -->
+      </p>
+
+      <p style="line-height: 30px;">
+        I hereby certify that I have personally examined Mr./Mrs./Ms.
+        <input id="name" type="text" style="width: 180px" />
+        S/W/D of <input id="guardian" type="text" style="width: 180px" />, residing at
+        <input id="address" type="text" style="width: 250px" />, who desirous of being
+        employed as <input id="designation" type="text" style="width: 110px" /> in the
+        <input id="company_name" type="text" style="width: 120px" />, and that his age, nearly as
+        can be ascertained from my examination is
+        <input id="age" type="text" style="width: 50px" /> years and that he is in my
+        opinion, fit/unfit for employment.I  <input id="text1" type="text" style="width: 150px" /> his descriptive marks are:
+      </p>
+
+      <p style="text-align: end"><input id="remark1" style="width: 300px" type="text" /></p>
+      <p style="text-align: end"><input id="remark2" style="width: 300px" type="text" /></p>
+      <br />
+      <div class="signature-section">
+        <p>Signature of left hand thumb impression of person employed</p>
+        <p style="text-align: right">Signature Stamp of Certifying Surgeon</p>
+      </div>
+      <br />
+
+      <p>
+        I certify that I examined the person mentioned above on
+        <input id="verification_date" type="date" /> and extend this certificate until
+        <input id="end_date" type="date" />
+      </p>
+
+      <div class="signature-box">
+        <label for="">Signature of Certifying Surgeon</label>
+        <input id="signature" type="text" />
+      </div>
+
+      <!-- Footer -->
+
+      <div class="grid-container">
+        <div class="grid-item"><input id="prepared_by" style="border: none" type="text" /></div>
+        <div class="grid-item"><input id="approved_by" style="border: none" type="text" /></div>
+        <div class="grid-item">Prepared By</div>
+        <div class="grid-item">Approved By</div>
+      </div>
+      <div class="btn">
+        <button id="prevBtn">Previous</button>
+        <button type="submit" id="next-btn">Next</button>
+      </div>
+      <div id="errorMsg"></div>
+    </form>
+    <script src="./fitness_certificate.js"></script>
+  </body>
+</html>

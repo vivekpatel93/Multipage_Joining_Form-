@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Contract</title>
+    <link rel="stylesheet" href="./employee_contract.css">
+</head>
+
+<body>
+    <section class="container">
+        <section class="mainbox">
+            <form id="contract_form">
+                <section class="inner_container">
+                    <div class="text">
+                        <h2>I. General Information</h2>
+                    </div>
+                    <div class="field_area">
+                        <label for="fullName">Full Name :</label>
+                        <input id="fullName" type="text" placeholder="First_Name Last_Name">
+                    </div>
+                    <div class="field_area">
+                        <label for="fatherName">Father's/Spouse Name :</label>
+                        <input id="fatherName" type="text" placeholder="First_Name Last_Name">
+                    </div>
+                    <div class="field_area">
+                        <label for="presentAddress">Present Address :</label>
+                        <input id="presentAddress" type="text">
+                    </div>
+                    <div class="field_area">
+                        <label for="permanentAddress">Permanent Address :</label>
+                        <input id="permanentAddress" type="text">
+                    </div>
+                    <div class="field_area">
+                        <label for="contactNumber">Contact Number :</label>
+                        <input id="contactNumber" type="tel" pattern="[0-9]{10}" maxlength="10" placeholder="Enter 10 digit number">
+                    </div>
+                    <div class="field_area">
+                        <label for="highestEducation">Highest Education :</label>
+                        <input id="highestEducation" type="text">
+                    </div>
+                    <div class="field_area">
+                        <label for="email">Email Id:</label>
+                        <input id="email" type="email" placeholder="user@gmail.com" required>
+                    </div>
+                    <div class="field_area">
+                        <label for="dob">Date Of Birth :</label>
+                        <input id="dob" type="date" required>
+                    </div>
+                    <div class="field_area">
+                        <label for="gender">Gender :</label>
+                        <select name="gender" id="gender">
+                            <option value="">Select Gender</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Other">Others</option>
+                        </select>
+                    </div>
+                    <div class="field_area">
+                        <label for="nationality">Nationality :</label>
+                        <input id="nationality" type="text">
+                    </div>
+                    <div class="field_area">
+                        <label for="maritalStatus">Marital Status :</label>
+                        <select name="maritalStatus" id="maritalStatus">
+                        <option value="">Select Option</option>
+                        <option value="Single">Single</option>
+                        <option value="Married">Married</option>
+                        
+                    </select>
+                    </div>
+                </section>
+                <section class="inner_container">
+                    <div class="field_area">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th colspan="5">II.Family Details (Immediate Family Members)</th>
+                                </tr>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Relationship</th>
+                                    <th>Age</th>
+                                    <th>Occupation</th>
+                                    <th>Residing With You(Y/N)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                </tr>
+                                <tr>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                </tr>
+                                <tr>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                </tr>
+                                <tr>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+                
+                <section class="inner_container">
+                    <div class="field_area">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th colspan="6">III. Work Experience Details</th>
+                                </tr>
+                                <tr>
+                                    <th rowspan="2">Company Name</th>
+                                    <th rowspan="2">Position Held</th>
+                                    <th>From</th>
+                                    <th>To</th>
+                                    <th>CTC(PA)</th>
+                                    <th rowspan="2">Other Benefits</th>
+                                </tr>
+                                <tr>
+                                    <th>(mm/yyyy)</th>
+                                    <th>(mm/yyyy)</th>
+                                    <th>Fixed &amp; Variable</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                </tr>
+                                <tr>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                </tr>
+                                <tr>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+                <section class="inner_container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th colspan="2">IV. Reference</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Name and Contact Number</td>
+                                <td id="user_inpt"><input type="text"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+                <section class="inner_container">
+                    <div class="field_area">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th colspan="3">V. Past Association With Merino</th>
+                                </tr>
+                                <tr>
+                                    <th> </th>
+                                    <th>Yes</th>
+                                    <th>No</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>In the past have you worked in MIL</td>
+                                    <td><input type="text"></td>
+                                    <td><input type="text"></td>
+                                </tr>
+
+
+                            </tbody>
+                        </table>
+
+
+                    </div>
+                </section>
+                <section class="inner_container">
+                    <div class="field_area">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Candidate Signature</th>
+                                    <th>Contractor Signature</th>
+                                    <th>HOD Signature</th>
+                                    <th>HR Signature</th>
+                                </tr>
+
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><input type="file"></td>
+                                    <td><input type="file"></td>
+                                    <td><input type="file"></td>
+                                    <td><input type="file"></td>
+                                </tr>
+
+
+                            </tbody>
+                        </table>
+
+
+                    </div>
+                </section>
+                <section class="inner_container">
+                    <div class="btn">
+                         <button type="submit">Next</button>
+                    </div>
+                </section>
+                <section class="inner_container">
+                    <div id="errorMsg"></div>
+                </section>
+            </form>
+        </section>
+
+    </section>  
+    <script src="./contract_from.js"></script>
+</body>
+
+</html>
